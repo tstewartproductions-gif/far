@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angelica Bess - FAR</title>
+<meta name="description" content="Listen to or buy FAR by Angelica Bess on IAMSIAM.">
+<meta property="og:type" content="music.album">
+<meta property="og:title" content="Angelica Bess - FAR">
+<meta property="og:description" content="Listen or buy - out now on IAMSIAM.">
+<meta property="og:url" content="https://far.iamsiam.info/">
+<meta property="og:image" content="https://far.iamsiam.info/art.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#000; --card:#0b0b0b; --fg:#fff; --meta:#8f8f88; --border:#2c2c2a; --hover:#161615;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{
+  min-height:100vh;color:var(--fg);font-family:var(--mono);font-size:14px;line-height:1.4;
+  display:flex;flex-direction:column;align-items:center;padding:32px 16px 24px;
+}
+.backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
+.backdrop::before{
+  content:"";position:absolute;inset:-80px;
+  background:url("art.jpg") center/cover no-repeat;
+  filter:blur(48px) brightness(.45) saturate(1.1);
+}
+a{color:inherit;text-decoration:none}
+.card{
+  width:100%;max-width:420px;background:var(--card);border:1px solid var(--border);
+  box-shadow:0 24px 80px rgba(0,0,0,.6);
+}
+.hero{background:#000}
+.hero img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.hero.video{aspect-ratio:16/9}
+.hero iframe{display:block;width:100%;height:100%;border:0}
+.head{padding:18px 20px 16px;text-align:center;border-bottom:1px solid var(--border)}
+.head h1{font-size:18px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.head .artist{margin-top:4px;font-size:12px;color:var(--meta);letter-spacing:.1em;text-transform:uppercase}
+.head .choose{margin-top:12px;font-size:11px;color:var(--meta);letter-spacing:.08em;text-transform:uppercase}
+.row{
+  display:flex;align-items:center;gap:14px;padding:14px 20px;min-height:64px;
+  border-bottom:1px solid var(--border);transition:background .12s;
+}
+.row:last-child{border-bottom:0}
+.row:hover,.row:focus-visible{background:var(--hover);outline:0}
+.ico{flex:none;width:28px;height:28px;display:grid;place-items:center}
+.ico svg{width:26px;height:26px;fill:var(--brand)}
+.svc{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.name{font-size:14px;font-weight:600;letter-spacing:.02em}
+.note{font-size:10px;color:var(--meta);letter-spacing:.06em;text-transform:uppercase}
+.btn{
+  flex:none;min-width:96px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;border:1px solid var(--fg);padding:8px 12px;
+}
+.row:hover .btn,.row:focus-visible .btn{background:var(--fg);color:var(--bg)}
+.row:first-of-type .btn{background:var(--fg);color:var(--bg)}
+footer{margin-top:22px;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--meta);letter-spacing:.12em}
+footer img{height:18px;width:auto;display:block}
+</style>
+</head>
+<body>
+<div class="backdrop"></div>
+<main class="card">
+<div class="hero video"><iframe src="https://www.youtube.com/embed/_S1mnhKU2xI?rel=0&playsinline=1" title="FAR" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="head">
+<h1>FAR</h1>
+<div class="artist">Angelica Bess</div>
+<div class="choose">Choose music service</div>
+</div>
+<a class="row" href="https://iamsiam.bandcamp.com/track/far" target="_blank" rel="noopener" style="--brand:#1da0c3"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg></span><span class="svc"><span class="name">Bandcamp</span></span><span class="btn">Buy</span></a>
+<a class="row" href="https://geo.music.apple.com/us/album/far-single/6844534749?app=music" target="_blank" rel="noopener" style="--brand:#fa243c"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg></span><span class="svc"><span class="name">Apple Music</span></span><span class="btn">Play</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=_S1mnhKU2xI" target="_blank" rel="noopener" style="--brand:#ff0000"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span><span class="svc"><span class="name">YouTube</span></span><span class="btn">Play</span></a>
+<a class="row" href="https://geo.itunes.apple.com/us/album/far-single/6844534749?app=itunes" target="_blank" rel="noopener" style="--brand:#fb5bc5"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.977 23.999c-2.483 0-4.898-.777-6.954-2.262a11.928 11.928 0 01-4.814-7.806A11.954 11.954 0 012.3 4.994 11.85 11.85 0 0110.08.159a11.831 11.831 0 018.896 2.104 11.933 11.933 0 014.815 7.807 11.958 11.958 0 01-2.091 8.937 11.855 11.855 0 01-7.78 4.835 12.17 12.17 0 01-1.943.157zm-6.474-2.926a11.022 11.022 0 008.284 1.96 11.044 11.044 0 007.246-4.504c3.583-5.003 2.445-12.003-2.538-15.603a11.022 11.022 0 00-8.284-1.96A11.046 11.046 0 002.966 5.47C-.618 10.474.521 17.473 5.503 21.073zm10.606-3.552a2.08 2.08 0 001.458-1.468l.062-.216.008-5.786c.006-4.334 0-5.814-.024-5.895a.535.535 0 00-.118-.214.514.514 0 00-.276-.073c-.073 0-.325.035-.56.078-1.041.19-7.176 1.411-7.281 1.45a.786.786 0 00-.399.354l-.065.128s-.031 9.07-.078 9.172a.7.7 0 01-.376.35 9.425 9.425 0 01-.609.137c-1.231.245-1.688.421-2.075.801-.22.216-.382.51-.453.82-.067.294-.045.736.051 1.005.1.281.262.521.473.71.192.148.419.258.674.324.563.144 1.618-.016 2.158-.328a2.36 2.36 0 00.667-.629c.06-.089.15-.268.2-.399.176-.456.181-8.581.204-8.683a.44.44 0 01.32-.344c.147-.04 6.055-1.207 6.222-1.23.146-.02.284.027.36.12a.29.29 0 01.109.096c.048.07.051.213.058 2.785.008 2.96.012 2.892-.149 3.079-.117.136-.263.189-.864.31-.914.188-1.226.276-1.576.447-.437.213-.679.446-.867.835a1.58 1.58 0 00-.182.754c.001.49.169.871.55 1.245.035.034.069.066.104.097.192.148.387.238.633.294.37.082 1.124.025 1.641-.126z"/></svg></span><span class="svc"><span class="name">iTunes</span></span><span class="btn">Download</span></a>
+</main>
+<footer><img src="logo.png" alt=""><span>IAMSIAM</span></footer>
+</body>
+</html>
